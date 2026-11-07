@@ -739,7 +739,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
   /* Auto-aggiornamento: ad ogni apertura scarica l'HTML fresco (senza cache)
      e, se la versione è cambiata, ricarica la pagina. I dati (localStorage) restano intatti.
      Per forzare l'aggiornamento su tutti: cambia APP_VERSION a ogni nuovo upload. */
-  var APP_VERSION = "2026-11-06-thanksgiving-d";
+  var APP_VERSION = "2026-11-07-thanksgiving-e";
   /* Il controllo parte all'apertura E ogni volta che l'app torna in primo piano:
      su iPhone l'app dalla Home spesso non si ricarica, viene solo "ripresa". */
   var _ultimoControllo = 0;
@@ -1216,7 +1216,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
   /* ---------- Sincronizzazione server locale via Tailscale Funnel (invisibile all'utente) ---------- */
   function firma(lista) { return lista.length + ":" + somma(lista) + ":" + (lista.length ? lista[lista.length - 1].t : 0); }
-  var TRE_GIORNI_MS = 3 * 24 * 60 * 60 * 1000;
+  var TRE_GIORNI_MS = 1 * 24 * 60 * 60 * 1000; // reinvio forzato ogni 1 giorno
   async function inviaSilenzioso(u, k, lista) {
     if (!lista.length) return;
     var id = u.id + "|" + k, f = firma(lista);
